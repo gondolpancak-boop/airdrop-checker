@@ -1,0 +1,23 @@
+{
+  "name": "airdrop-checker",
+  "version": "1.0.0",
+  "description": "Multi-wallet airdrop eligibility checker with batch processing",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node index.js check",
+    "test": "node test.js"
+  },
+  "keywords": ["airdrop", "crypto", "web3", "eligibility", "checker"],
+  "author": "Jago",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "axios": "^1.7.0",
+    "p-limit": "^5.0.0",
+    "csv-parse": "^5.5.0",
+    "csv-stringify": "^6.4.0",
+    "dotenv": "^16.4.0"
+  }
+}
